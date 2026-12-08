@@ -1,0 +1,3 @@
+E1;Videoprojecteur;AUDIOVISUEL;5
+E2;PC Portable;INFORMATIQUE;10
+E3;Tableau Interactif;AUDIOVISUEL;2

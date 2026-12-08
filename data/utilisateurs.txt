@@ -1,0 +1,3 @@
+U1;Rachid;Haythem;ETUDIANT
+U2;Abid;Malek;ETUDIANT
+U3;Bouri;Fatma;ENSEIGNANT

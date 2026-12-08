@@ -1,0 +1,3 @@
+S1;Amphi A;120;Bloc A
+S2;Salle TP1;30;Bloc B
+S3;Salle Reunion;20;Bloc A
